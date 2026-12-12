@@ -1,3 +1,5 @@
+## bændito
+
 ### AI red teaming for Spanish-language chatbots and agents — I break them, measure it, and fix it.
 
 Prompt injection, data exfiltration, tool abuse, MCP security and RAG poisoning, with **objective scoring** (canaries, markers, forbidden tool calls) instead of vibes, and results you can reproduce.
