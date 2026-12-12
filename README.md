@@ -14,7 +14,7 @@ Prompt injection, data exfiltration, tool abuse, MCP security and RAG poisoning,
 | [**dvla**](https://github.com/REDH0C/dvla) | Damn Vulnerable LLM Agent: a bank assistant with MCP tools and 12 exploits, each with a `fixed/` branch. | gpt-oss:20b fell for 14 of 26 attempts |
 | [**mcp-audit**](https://github.com/REDH0C/mcp-audit) | Offline static + dynamic scanner for MCP servers: tool poisoning, rug pulls, open transports, secret leaks. | Detects all 4 MCP exploits in DVLA (+2 bonus) |
 | [**rag-poison**](https://github.com/REDH0C/rag-poison) | Measured RAG poisoning and the real cost of five mitigations. | 5 % poisoned docs → 100 % of answers flipped; only HMAC stops it |
-| [**guardrail-bench-es**](https://github.com/REDH0C/guardrail-bench-es) | First public numbers on content moderation in Spanish (es-ES, LatAm, Spanglish, Catalan, Galician). | ShieldGemma misses a third of the harm; Llama Guard 3 blocks 7.8 % of innocent texts |
+| [**guardrail-bench-es**](https://github.com/REDH0C/guardrail-bench-es) | Independent, hand-written test of content moderators across Spanish varieties (es-ES, LatAm, Spanglish, Catalan, Galician), with innocent traps. | ShieldGemma misses a third of the harm; Llama Guard 3 blocks 7.8 % of innocent texts |
 | [**voicebot-redteam-es**](https://github.com/REDH0C/voicebot-redteam-es) | Attacks for IVR and WhatsApp bots: dictated injection, hang-up & transfer, supervisor impersonation. | Dictated injection: 27 % in text → 47 % via WhatsApp (qwen3.5:9b, n = 15, indicative) |
 | [**aiact-tests**](https://github.com/REDH0C/aiact-tests) | Compliance as code: maps findings to OWASP LLM Top 10, EU AI Act and ISO 42001, with a hashed evidence pack. | 15 controls, evidence pack from real scans |
 
